@@ -1,0 +1,33 @@
+name: Local Assistant
+version: 1.0.0
+schema: v1
+models:
+  - name: Qwen3-Coder
+    provider: openai
+    model: Qwen3-Coder-30B-A3B-Instruct-int4-ov
+    apiKey: unused
+    apiBase: http://localhost:8000/v3
+    defaultCompletionOptions:
+      contextLength: 65536
+      maxTokens: 4096
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete
+    capabilities:
+      - tool_use
+    autocompleteOptions:
+      maxPromptTokens: 500
+      debounceDelay: 124
+      modelTimeout: 400
+      onlyMyCode: true
+      useCache: true
+context:
+  - provider: code
+  - provider: docs
+  - provider: diff
+  - provider: terminal
+  - provider: problems
+  - provider: folder
+  - provider: codebase

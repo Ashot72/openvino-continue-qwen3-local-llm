@@ -1,0 +1,10 @@
+# OpenVINO Model Server — ignore contents; keep folder via .gitkeep
+ovms/**
+!ovms/.gitkeep
+
+# Qwen3-Coder OpenVINO IR snapshot — ignore contents; keep folder via .gitkeep
+model/Qwen3-Coder-30B-A3B-Instruct-int4-ov/**
+!model/Qwen3-Coder-30B-A3B-Instruct-int4-ov/.gitkeep
+
+# OVMS runtime cache (--cache_dir)
+cache/
